@@ -2,6 +2,9 @@
 ## 概要
 
 手が小さい人でも遊びやすい、シンプル操作でクラシカルな音楽を演奏する音楽ゲーム  
+
+https://github.com/user-attachments/assets/5568308d-86b0-4c2d-93bf-84217e66613d
+
 <table>
   <tr>
     <td align="center">

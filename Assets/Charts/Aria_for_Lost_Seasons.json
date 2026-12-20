@@ -1,0 +1,120 @@
+{
+    "musicTitle": "Aria_for_Lost_Seasons",
+    "notes": [
+        {
+            "time": 1.0986621379852296,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 1.797324299812317,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 2.7413151264190676,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 3.7919955253601076,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 4.767982006072998,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 5.738662242889404,
+            "lane": 2,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 6.570657730102539,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 6.767982006072998,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 6.959977149963379,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 7.210657596588135,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 7.381315231323242,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 7.557324409484863,
+            "lane": 2,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 8.079977035522461,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 8.277324676513672,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 8.458662033081055,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 8.63997745513916,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 8.79997730255127,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 8.991995811462403,
+            "lane": 2,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 9.349319458007813,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 9.530657768249512,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 9.717324256896973,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 9.930657386779786,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 10.159976959228516,
+            "lane": 0,
+            "isDoubleNotes": true
+        }
+    ]
+}
